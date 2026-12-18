@@ -1,0 +1,72 @@
+{
+  "type": "FeatureCollection",
+  "name": "geopharma_quest_simulasi_jember",
+  "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rumah-simulasi",
+        "code": "SIM-01",
+        "name": "Rumah Simulasi Kaliwates",
+        "category": "rumah",
+        "categoryLabel": "Rumah — Penyimpanan Obat",
+        "missionId": "misi-rumah",
+        "isSimulation": true
+      },
+      "geometry": { "type": "Point", "coordinates": [113.7021, -8.1652] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "apotek-simulasi",
+        "code": "SIM-02",
+        "name": "Apotek Simulasi Wijaya",
+        "category": "apotek",
+        "categoryLabel": "Apotek — Penggunaan Obat yang Benar",
+        "missionId": "misi-apotek",
+        "isSimulation": true
+      },
+      "geometry": { "type": "Point", "coordinates": [113.6912, -8.1734] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "puskesmas-simulasi",
+        "code": "SIM-03",
+        "name": "Puskesmas Simulasi Patrang",
+        "category": "puskesmas",
+        "categoryLabel": "Puskesmas — Penggunaan Antibiotik",
+        "missionId": "misi-puskesmas",
+        "isSimulation": true
+      },
+      "geometry": { "type": "Point", "coordinates": [113.7143, -8.1471] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sekolah-simulasi",
+        "code": "SIM-04",
+        "name": "SMA Simulasi Jember Barat",
+        "category": "sekolah",
+        "categoryLabel": "Sekolah — Swamedikasi",
+        "missionId": "misi-sekolah",
+        "isSimulation": true
+      },
+      "geometry": { "type": "Point", "coordinates": [113.6804, -8.1812] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lingkungan-simulasi",
+        "code": "SIM-05",
+        "name": "Balai Warga Simulasi Sumbersari",
+        "category": "lingkungan",
+        "categoryLabel": "Lingkungan Masyarakat — Literasi Obat",
+        "missionId": "misi-lingkungan",
+        "isSimulation": true
+      },
+      "geometry": { "type": "Point", "coordinates": [113.7186, -8.1903] }
+    }
+  ]
+}
